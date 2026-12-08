@@ -1,0 +1,20 @@
+{
+  "name": "simpleud",
+  "package": "simpleud",
+  "version": "1.0.0",
+  "title": "مكتبة simpleud — مكتبة simpleud للغة APL للغة APL",
+  "description": "مكتبة simpleud للغة APL. كلمات عربية للغة APL تلف حزمة simpleud.",
+  "entry": "simpleud_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "simpleud"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "simpleud"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-simpleud"
+}
