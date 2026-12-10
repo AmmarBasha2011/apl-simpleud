@@ -3,7 +3,7 @@
  "package": "simpleud",
  "version": "1.0.0",
  "title": "مكتبة simpleud للغة APL",
- "description": "مكتبة simpleud للغة APL. كلمات عربية للغة APL تلف حزمة simpleud.",
+ "description": "رفع الملفات وتنزيلها بأسماء عربية: المسارات والتحميل غير المتزامن.",
  "entry": "simpleud_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
