@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة simpleud للغة APL
 
 مكتبة simpleud للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `simpleud`.
